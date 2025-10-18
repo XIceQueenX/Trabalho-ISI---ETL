@@ -1,0 +1,31 @@
+ProductID,ProductName,Category,StockAtual,StockMinimo,PrecoCompra,PrecoVenda,Fornecedor
+P001,Arroz Carolina 1kg,Mercearia,15,10,0.85,1.25,SuperArroz Lda
+P002,Leite Mimosa 1L,Lacticínios,8,15,0.45,0.75,Mimosa SA
+P003,Atum Tenório 120g,Conservas,5,8,1.20,2.10,Tenório Pesca
+P004,Azeite Gallo 1L,Mercearia,3,5,3.50,5.90,Gallo SA
+P005,Cerveja Super Bock 33cl,Bebidas,25,20,0.60,1.10,Super Bock
+P006,Massa Espaguete 500g,Mercearia,2,12,0.35,0.65,Milaneza
+P007,Filetes Frango 500g,Talho,12,8,3.20,5.50,PoupaFrango
+P008,Iogurte Danone 125g,Lacticínios,18,25,0.25,0.45,Danone
+P009,Café Delta 250g,Mercearia,7,10,2.80,4.50,Delta Cafés
+P010,Água Vitalis 1.5L,Bebidas,30,20,0.15,0.40,Vitalis
+P011,Chocolate Milka 100g,Mercearia,22,15,1.10,1.80,Mondelez
+P012,Detergente Roupa Persil 2L,Limpeza,9,12,2.50,4.20,Henkel
+P013,Papel Higiénico Renova 8rolos,Limpeza,14,10,1.80,3.00,Renova
+P014,Sabonete Dove 90g,Limpeza,25,20,0.40,0.85,Unilever
+P015,Pão de Forma Bimbo 500g,Padaria,11,8,1.00,1.70,Bimbo
+P016,Queijo Flamengo 200g,Lacticínios,6,10,1.80,3.00,Lactogal
+P017,Fiambre Nobre 160g,Talho,9,12,1.50,2.60,Nobre
+P018,Sumo Compal 1L,Bebidas,17,15,0.80,1.40,Compal
+P019,Bolachas Oreo 300g,Mercearia,13,10,1.20,2.00,Mondelez
+P020,Sardinhas Conserva 120g,Conservas,4,6,1.00,1.80,Ramirez
+P021,Azeitonas Recheadas 200g,Conservas,8,5,1.40,2.30,Casa Azul
+P022,Vinho Casa Ermelinda 75cl,Bebidas,16,10,2.50,5.00,Sogrape
+P023,Cereais Nestlé 500g,Mercearia,19,15,1.50,2.60,Nestlé
+P024,Desodorizante Rexona 150ml,Limpeza,21,15,1.80,3.20,Unilever
+P025,Manteiga Mimosa 250g,Lacticínios,7,10,1.20,2.10,Mimosa
+P026,Pizza Fresca 400g,Congelados,5,8,1.80,3.20,Dr.Oetker
+P027,Gelado Magnum 100ml,Congelados,14,10,0.90,1.80,Wall's
+P028,Hambúrguer Bovino 400g,Talho,3,5,3.50,6.00,PoupaCarne
+P029,Legumes Congelados 1kg,Congelados,11,8,1.20,2.10,Iglu
+P030,Refrigerante Coca-Cola 2L,Bebidas,28,15,0.70,1.50,Coca-Cola
